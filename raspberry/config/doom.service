@@ -1,0 +1,16 @@
+# ~/.config/systemd/user/doom.service
+[Unit]
+Description=DOOM V5 Latveria Autonomous System
+After=pipewire.service pipewire-pulse.service wireplumber.service
+Wants=pipewire.service pipewire-pulse.service wireplumber.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/doom-voice
+ExecStart=%h/LotusLampX/cli/.venv/bin/python -u %h/doom-voice/doom_v5.py --protetto
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=15
+
+[Install]
+WantedBy=default.target

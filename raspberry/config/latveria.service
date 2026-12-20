@@ -1,0 +1,14 @@
+# ~/.config/systemd/user/latveria.service
+[Unit]
+Description=Latveria Control Android API
+
+[Service]
+Type=simple
+WorkingDirectory=%h/doom-voice
+ExecStart=/usr/bin/python3 -u %h/doom-voice/latveria_api.py
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target

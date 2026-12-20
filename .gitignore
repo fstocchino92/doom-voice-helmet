@@ -1,0 +1,36 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+# --- Latveria ---
+# Modello vocale (troppo pesante: si scarica con scripts/scarica-modello-vosk.sh)
+androidApp/src/main/assets/vosk-model-*/
+# App compilate
+*.apk
+*.aab
+# File locali e di lavoro
+backup/
+build-error.log
+Claude outputs/
+# Segreti: non devono MAI finire su GitHub
+*.key
+*.pem
+*.jks
+*.keystore
+.env

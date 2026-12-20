@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="no"?>
+<!-- /etc/avahi/services/latveria.service -->
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+    <name>Latveria Control</name>
+    <service>
+        <type>_latveria._tcp</type>
+        <port>8765</port>
+    </service>
+</service-group>
